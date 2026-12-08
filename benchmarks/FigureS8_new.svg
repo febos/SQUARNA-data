@@ -5,7 +5,7 @@
    viewBox="0 0 504 360"
    version="1.1"
    id="svg12456"
-   sodipodi:docname="FigureS5_new.svg"
+   sodipodi:docname="FigureS8_new.svg"
    inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    xml:space="preserve"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -26,7 +26,7 @@
      inkscape:document-units="pt"
      showgrid="false"
      inkscape:zoom="0.87916667"
-     inkscape:cx="355.45024"
+     inkscape:cx="356.58768"
      inkscape:cy="-369.09952"
      inkscape:window-width="2835"
      inkscape:window-height="1269"
@@ -402,7 +402,7 @@
      height="366.51523"
      x="-233.30716"
      y="-511.32294"
-     inkscape:export-filename="FigureS5_new_200.png"
+     inkscape:export-filename="FigureS8_new_200.png"
      inkscape:export-xdpi="200"
      inkscape:export-ydpi="200" /><defs
      id="defs12454"><clipPath
@@ -418,7 +418,7 @@
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect32529);fill:#000000;fill-opacity:1;stroke:none"><tspan
        x="-353.7832"
        y="-637.38038"
-       id="tspan143570">A</tspan></text><g
+       id="tspan25815">a</tspan></text><g
      id="figure_1-7"
      transform="translate(-185.46706,-518.779)"><g
        id="patch_1-2"><path
@@ -22145,7 +22145,7 @@
      style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect32529-7);fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-353.7832"
        y="-637.38038"
-       id="tspan143572">B</tspan></text><g
+       id="tspan25817">b</tspan></text><g
      id="figure_1-4"
      transform="translate(267.53294,-518.779)"><g
        id="patch_1-5"><path
@@ -43946,4 +43946,12 @@
              x="336.94272"
              y="181.8"
              style="fill:#55a868;stroke:#4c4c4c;stroke-width:0.5"
-             id="use118187" /></g></g></g></g></svg>
+             id="use118187" /></g></g></g></g><text
+     xml:space="preserve"
+     style="font-size:32px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;fill:#000000;stroke:#000000;stroke-width:2.06362;stroke-opacity:0"
+     x="242.45026"
+     y="-478.25903"
+     id="text13045"><tspan
+       sodipodi:role="line"
+       id="tspan13043"
+       style="stroke-width:2.06362"></tspan></text></svg>

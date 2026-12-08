@@ -8,7 +8,7 @@
    version="1.1"
    id="svg5"
    xml:space="preserve"
-   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    sodipodi:docname="Figure2_new.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -26,12 +26,12 @@
      inkscape:document-units="mm"
      showgrid="false"
      inkscape:zoom="0.5"
-     inkscape:cx="-1857"
-     inkscape:cy="-1567"
-     inkscape:window-width="1860"
-     inkscape:window-height="1016"
-     inkscape:window-x="60"
-     inkscape:window-y="27"
+     inkscape:cx="-1856"
+     inkscape:cy="-1569"
+     inkscape:window-width="5054"
+     inkscape:window-height="1371"
+     inkscape:window-x="66"
+     inkscape:window-y="32"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1"
      showguides="false"
@@ -13693,7 +13693,7 @@
          id="tspan6576-5-8-2"
          x="-640.9184"
          y="-386.20459"
-         style="font-size:12.7px;stroke-width:0">D</tspan></text><text
+         style="font-size:12.7px;stroke-width:0">d</tspan></text><text
        xml:space="preserve"
        style="font-size:12.7px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none"
        x="-647.74115"
@@ -13703,7 +13703,7 @@
          id="tspan6576-5"
          x="-647.74115"
          y="-632.59241"
-         style="font-size:12.7px;stroke-width:0">B</tspan></text><text
+         style="font-size:12.7px;stroke-width:0">b</tspan></text><text
        xml:space="preserve"
        style="font-size:12.7px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;fill:#000000;stroke:#000000;stroke-width:0;stroke-miterlimit:10;stroke-dasharray:none"
        x="-772.42749"
@@ -13713,7 +13713,7 @@
          id="tspan6576"
          x="-772.42749"
          y="-632.55414"
-         style="font-size:12.7px;stroke-width:0">A</tspan></text><text
+         style="font-size:12.7px;stroke-width:0">a</tspan></text><text
        xml:space="preserve"
        style="font-size:12.7px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none"
        x="-480.22491"
@@ -13723,4 +13723,4 @@
          id="tspan6576-5-8"
          x="-480.22491"
          y="-632.46539"
-         style="font-size:12.7px;stroke-width:0">C</tspan></text></g></svg>
+         style="font-size:12.7px;stroke-width:0">c</tspan></text></g></svg>

@@ -6,7 +6,7 @@
    version="1.1"
    id="svg362"
    sodipodi:docname="FigureS2_new.svg"
-   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    xml:space="preserve"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -26,13 +26,13 @@
      inkscape:document-units="pt"
      showgrid="false"
      inkscape:zoom="0.38854045"
-     inkscape:cx="1841.5071"
-     inkscape:cy="-1190.3523"
-     inkscape:window-width="1860"
-     inkscape:window-height="1016"
-     inkscape:window-x="60"
-     inkscape:window-y="27"
-     inkscape:window-maximized="1"
+     inkscape:cx="1854.3758"
+     inkscape:cy="-1218.6633"
+     inkscape:window-width="2367"
+     inkscape:window-height="1197"
+     inkscape:window-x="1021"
+     inkscape:window-y="51"
+     inkscape:window-maximized="0"
      inkscape:current-layer="svg362"
      inkscape:showpageshadow="2"
      inkscape:deskcolor="#d1d1d1" /><metadata
@@ -3409,50 +3409,50 @@
      id="text6569"
      style="font-style:normal;font-weight:normal;font-size:74.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571);display:inline;fill:#000000;fill-opacity:1;stroke:none"><tspan
        x="-165.9375"
-       y="-1181.209"
-       id="tspan20944">A</tspan></text><text
+       y="-1179.3341"
+       id="tspan9363">a</tspan></text><text
      xml:space="preserve"
      transform="matrix(0.75,0,0,0.75,396.53049,-616.73323)"
      id="text6569-6"
      style="font-style:normal;font-weight:normal;font-size:42.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571-0);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-165.9375"
-       y="-1209.5215"
-       id="tspan20946">No SRtrain overlap (N=58)</tspan></text><text
+       y="-1208.4501"
+       id="tspan9365">No SRtrain overlap (N=58)</tspan></text><text
      xml:space="preserve"
      transform="matrix(0.75,0,0,0.75,1262.9153,-616.5734)"
      id="text6569-6-6"
      style="font-style:normal;font-weight:normal;font-size:42.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571-0-7);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-165.9375"
-       y="-1209.5215"
-       id="tspan20948">No Rfam hits (N=102)</tspan></text><text
+       y="-1208.4501"
+       id="tspan9367">No Rfam hits (N=102)</tspan></text><text
      xml:space="preserve"
      transform="matrix(0.75,0,0,0.75,1656.8018,-616.7334)"
      id="text6569-6-6-5"
      style="font-style:normal;font-weight:normal;font-size:42.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571-0-7-6);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-165.9375"
-       y="-1209.5215"
-       id="tspan20950">Pseudoknotted (N=63)</tspan></text><text
+       y="-1208.4501"
+       id="tspan9369">Pseudoknotted (N=63)</tspan></text><text
      xml:space="preserve"
      transform="matrix(0.75,0,0,0.75,2129.151,-616.7334)"
      id="text6569-6-6-5-6"
      style="font-style:normal;font-weight:normal;font-size:42.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571-0-7-6-2);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-165.9375"
-       y="-1209.5215"
-       id="tspan20952">Nested (N=184)</tspan></text><text
+       y="-1208.4501"
+       id="tspan9371">Nested (N=184)</tspan></text><text
      xml:space="preserve"
      transform="matrix(0.75,0,0,0.75,1621.6203,-689.8294)"
      id="text6569-5"
      style="font-style:normal;font-weight:normal;font-size:74.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571-7);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-165.9375"
-       y="-1181.209"
-       id="tspan20954">B</tspan></text><text
+       y="-1179.3341"
+       id="tspan9373">b</tspan></text><text
      xml:space="preserve"
      transform="matrix(0.75,0,0,0.75,864.61611,-616.7334)"
      id="text6569-6-4"
      style="font-style:normal;font-weight:normal;font-size:42.6667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect6571-0-5);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:round"><tspan
        x="-165.9375"
-       y="-1209.5215"
-       id="tspan20956">SRtrain overlap (N=87)</tspan></text><g
+       y="-1208.4501"
+       id="tspan9375">SRtrain overlap (N=87)</tspan></text><g
      id="figure_1-5"
      transform="translate(732.46453,-1510.547)"><g
        id="patch_1-6"><path

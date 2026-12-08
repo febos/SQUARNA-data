@@ -5,7 +5,7 @@
    viewBox="0 0 576 576"
    version="1.1"
    id="svg512"
-   sodipodi:docname="FigureS6_new.svg"
+   sodipodi:docname="FigureS9_new.svg"
    xml:space="preserve"
    inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -27,8 +27,8 @@
      inkscape:document-units="pt"
      showgrid="false"
      inkscape:zoom="0.66861979"
-     inkscape:cx="726.12269"
-     inkscape:cy="-384.3739"
+     inkscape:cx="727.61831"
+     inkscape:cy="-382.87829"
      inkscape:window-width="2949"
      inkscape:window-height="1240"
      inkscape:window-x="1605"
@@ -489,7 +489,7 @@
      height="594.55835"
      x="-149.29965"
      y="-644.12726"
-     inkscape:export-filename="FigureS6_new_200.png"
+     inkscape:export-filename="FigureS9_new_200.png"
      inkscape:export-xdpi="200"
      inkscape:export-ydpi="200" /><g
      id="figure_1-36"
@@ -1153,9 +1153,9 @@
      transform="matrix(0.75,0,0,0.75,-13.944789,-9.3113402)"
      id="text4519"
      style="font-size:48px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;white-space:pre;shape-inside:url(#rect4521);fill:#000000;stroke:#000000;stroke-width:0"><tspan
-       x="-157.6485"
+       x="-155.77652"
        y="-789.80451"
-       id="tspan5342">A</tspan></text><g
+       id="tspan1785">a</tspan></text><g
      id="figure_1"
      transform="translate(275.93829,-629.828)"><g
        id="patch_1"><path
@@ -1838,6 +1838,6 @@
      transform="matrix(0.75,0,0,0.75,391.79727,-9.4196199)"
      id="text4519-6"
      style="font-size:48px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;white-space:pre;shape-inside:url(#rect4521-2);display:inline;fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round"><tspan
-       x="-157.91249"
+       x="-157.07249"
        y="-789.80451"
-       id="tspan5344">B</tspan></text></svg>
+       id="tspan1787">b</tspan></text></svg>
